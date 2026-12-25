@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio interaktif Maria Erika Julieta Soya — Mahasiswi Teknik Industri UKRIDA (IPK 3.78), Project Support Intern Business Process Excellence di PT Pharos Indonesia, fokus pada Product Management, BPMN, ERP &amp; Data Analytics.">
+  <title>Maria Erika Julieta Soya — Interactive Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Beranda Maria Erika">
+        <span class="brand-mark" aria-hidden="true">ME</span>
+        <span class="brand-name">Maria Erika</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#ringkasan">Ringkasan</a>
+        <a href="#pharos">Pengalaman</a>
+        <a href="#portal">Portal Ergonomi</a>
+        <a href="#proyek">Studi Kasus</a>
+        <a href="#akademik">Akademik</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-sm btn-primary" href="#kontak">Hubungi</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="lens-bar" role="region" aria-label="Filter lensa peran">
+      <div class="container lens-inner">
+        <span class="lens-label">Lensa peran:</span>
+        <div class="lens-pills" id="roleLens" role="group" aria-label="Pilih fokus peran">
+          <button type="button" class="lens-pill is-active" data-lens="all" aria-pressed="true">Semua Fokus</button>
+          <button type="button" class="lens-pill" data-lens="pm" aria-pressed="false">Product Management</button>
+          <button type="button" class="lens-pill" data-lens="erp" aria-pressed="false">Business Process &amp; ERP</button>
+          <button type="button" class="lens-pill" data-lens="data" aria-pressed="false">PPIC &amp; Data Analytics</button>
+        </div>
+        <span class="lens-count" id="lensCount" aria-live="polite">Menampilkan semua item</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="status-chip">
+            <span class="status-dot" aria-hidden="true"></span>
+            Terbuka untuk magang Februari 2027
+          </span>
+          <h1 class="hero-title">Maria Erika<br>Julieta Soya</h1>
+          <p class="hero-lead">
+            Mahasiswi Teknik Industri Semester 7 di UKRIDA (IPK <span class="mono">3.78/4.00</span>) dan <strong>Project Support Intern — Business Process Excellence</strong> di PT Pharos Indonesia. Berpengalaman menjembatani kebutuhan pengguna dan tim teknis melalui <em>requirement gathering</em>, desain proses BPMN, UAT, implementasi ERP, dan otomasi data Python.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#proyek">Jelajahi studi kasus</a>
+            <button class="btn btn-secondary" type="button" id="copyEmailHero">Salin email</button>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/erikasoya11" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Dampak utama">
+            <div class="metric-item">
+              <strong class="mono">500+</strong>
+              <span>Pengguna ERP aktif</span>
+            </div>
+            <div class="metric-item">
+              <strong class="mono">52%</strong>
+              <span>Proses lebih cepat</span>
+            </div>
+            <div class="metric-item">
+              <strong class="mono">44%</strong>
+              <span>Lead time lebih singkat</span>
+            </div>
+            <div class="metric-item">
+              <strong class="mono">&gt;85%</strong>
+              <span>User CSAT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="assets/hero.webp" alt="Foto portrait formal Maria Erika Julieta Soya mengenakan jas almamater biru UKRIDA" width="360" height="480" fetchpriority="high">
+            <div class="portrait-caption">
+              <strong>Jakarta, Indonesia</strong>
+              <span>UKRIDA &bull; Teknik Industri (2023–Sekarang)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ringkasan / About -->
+    <section class="section" id="ringkasan">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-photo">
+            <img src="assets/about.webp" alt="Maria Erika Julieta Soya" width="200" height="200" loading="lazy">
+          </div>
+          <div class="about-content">
+            <h2 class="section-title">Ringkasan profil</h2>
+            <p class="body-text">
+              Saya tertarik pada persimpangan antara <strong>pengembangan produk digital</strong>, <strong>perancangan proses bisnis</strong>, dan <strong>pengambilan keputusan berbasis data</strong>. Saat ini saya menjalani magang di divisi Business Process Excellence, PT Pharos Indonesia (Agu 2026 – Feb 2027), serta telah menyelesaikan tiga periode berturut-turut sebagai Asisten Laboratorium (Statistika Industri, Ergonomi, dan PPIC) sambil memimpin bidang Publikasi, Desain, dan Dokumentasi di BEM FTIK dan HMTI UKRIDA.
+            </p>
+            <div class="focus-tags">
+              <span class="tag" data-tags="pm">Product Management</span>
+              <span class="tag" data-tags="pm erp">Business Process Design (BPMN)</span>
+              <span class="tag" data-tags="pm erp">Requirement Gathering &amp; UAT</span>
+              <span class="tag" data-tags="erp">ERP Implementation</span>
+              <span class="tag" data-tags="data">PPIC &amp; Operations</span>
+              <span class="tag" data-tags="data pm">Python &amp; SQL Analytics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive As-Is vs To-Be ERP Impact Comparator -->
+    <section class="section section-alt" id="pharos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Pengalaman magang — PT Pharos Indonesia</h2>
+            <p class="section-subtitle">Project Support Intern, Business Process Excellence &bull; Agu 2026 – Feb 2027</p>
+          </div>
+          <span class="period-badge">Pharos Group</span>
+        </div>
+
+        <div class="comparator-card">
+          <div class="comparator-controls" role="tablist" aria-label="Mode tampilan dampak Pharos">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-comp="compare">Bandingkan As-Is vs. To-Be</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-comp="efficiency">Fokus efisiensi waktu</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-comp="governance">Fokus tata kelola data</button>
+          </div>
+
+          <div class="comparator-body" id="comparatorBody">
+            <!-- Populated cleanly via JS & static defaults for instant render -->
+            <div class="comp-panel is-active" data-comp-panel="compare">
+              <div class="bar-group">
+                <div class="bar-meta">
+                  <strong>Waktu pemrosesan (Processing Time)</strong>
+                  <span class="delta-badge">52% lebih cepat</span>
+                </div>
+                <div class="bar-row">
+                  <span class="bar-label">As-Is</span>
+                  <div class="bar-track"><div class="bar-fill is-asis" style="width: 100%"></div></div>
+                  <span class="bar-val mono">33,5 mnt</span>
+                </div>
+                <div class="bar-row">
+                  <span class="bar-label">To-Be</span>
+                  <div class="bar-track"><div class="bar-fill is-tobe" style="width: 47.8%"></div></div>
+                  <span class="bar-val mono">16,0 mnt</span>
+                </div>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar-meta">
+                  <strong>Lead Time end-to-end</strong>
+                  <span class="delta-badge">44% lebih singkat</span>
+                </div>
+                <div class="bar-row">
+                  <span class="bar-label">As-Is</span>
+                  <div class="bar-track"><div class="bar-fill is-asis" style="width: 100%"></div></div>
+                  <span class="bar-val mono">9 hari</span>
+                </div>
+                <div class="bar-row">
+                  <span class="bar-label">To-Be</span>
+                  <div class="bar-track"><div class="bar-fill is-tobe" style="width: 55.6%"></div></div>
+                  <span class="bar-val mono">5 hari</span>
+                </div>
+              </div>
+
+              <div class="comp-kpis">
+                <div><strong class="mono">2</strong><span>Anak perusahaan manufaktur</span></div>
+                <div><strong class="mono">500+</strong><span>Pengguna aktif ERP</span></div>
+                <div><strong class="mono">&gt;85%</strong><span>User CSAT hasil wawancara</span></div>
+              </div>
+            </div>
+
+            <div class="comp-panel" data-comp-panel="efficiency" hidden>
+              <div class="efficiency-grid">
+                <div class="eff-box">
+                  <span class="eff-num mono">-17,5 mnt</span>
+                  <strong>Penghematan per transaksi</strong>
+                  <p>Hasil pengukuran wawancara pengguna <em>as-is vs. to-be</em> setelah migrasi proses ke sistem ERP terintegrasi.</p>
+                </div>
+                <div class="eff-box">
+                  <span class="eff-num mono">-4 hari</span>
+                  <strong>Pemangkasan siklus persetujuan</strong>
+                  <p>Digitalisasi <em>approval layers</em> berbasis peran mempercepat alur koordinasi antar-unit manufaktur dan pengadaan.</p>
+                </div>
+                <div class="eff-box">
+                  <span class="eff-num mono">&gt;85%</span>
+                  <strong>Penerimaan pengguna aktif</strong>
+                  <p>Didukung penyusunan buku panduan <em>user &amp; approver</em> serta pendampingan UAT sebelum rilis fitur.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="comp-panel" data-comp-panel="governance" hidden>
+              <div class="efficiency-grid">
+                <div class="eff-box">
+                  <span class="eff-num mono">810+</span>
+                  <strong>Entri vendor pricelist</strong>
+                  <p>Pemeliharaan daftar harga pemasok aktif dan validasi konsistensi mata uang pada master data ERP.</p>
+                </div>
+                <div class="eff-box">
+                  <span class="eff-num mono">300+</span>
+                  <strong>Item aktif termigrasi</strong>
+                  <p>Pemindahan data dari sistem lama sekaligus pembersihan kode dan nama produk duplikat.</p>
+                </div>
+                <div class="eff-box">
+                  <span class="eff-num mono">2.100+ &harr; 40k+</span>
+                  <strong>Rekonsiliasi Python Fuzzy Matching</strong>
+                  <p>Skrip berbantuan AI untuk mencocokkan 14 dataset gudang lama terhadap lebih dari 40.000 item master ERP.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="role-tabs-wrap">
+          <div class="role-tabs" role="tablist" aria-label="Rincian tanggung jawab">
+            <button type="button" class="subtab-btn is-active" role="tab" aria-selected="true" data-rtab="delivery">Product Delivery, BPMN &amp; UAT</button>
+            <button type="button" class="subtab-btn" role="tab" aria-selected="false" data-rtab="automation">Data Automation &amp; System Governance</button>
+          </div>
+
+          <div class="role-panel is-active" data-rpanel="delivery">
+            <ul class="clean-list">
+              <li class="lens-item" data-tags="erp pm">Mendukung implementasi ERP lintas <strong>2 anak perusahaan manufaktur Pharos Group (500+ user)</strong> serta mengukur dampak efisiensi melalui wawancara <em>as-is vs. to-be</em>.</li>
+              <li class="lens-item" data-tags="pm erp">Menjalankan <strong>requirement gathering</strong>, asesmen penyesuaian fitur UI/UX, penyusunan <em>test cases</em>, eksekusi <strong>UAT</strong>, pencatatan <em>issue ticketing</em>, dan dokumentasi MoM bersama <em>user</em> dan <em>engineer</em> untuk <em>new development system</em>.</li>
+              <li class="lens-item" data-tags="erp pm">Memetakan alur proses bisnis <em>to-be</em> menggunakan <strong>BPMN (Microsoft Visio)</strong> dan menyusun buku panduan <em>user &amp; approver</em> untuk standarisasi adopsi sistem.</li>
+            </ul>
+          </div>
+
+          <div class="role-panel" data-rpanel="automation" hidden>
+            <ul class="clean-list">
+              <li class="lens-item" data-tags="data erp">Membangun skrip <strong>Python Fuzzy Matching</strong> berbantuan AI untuk merekonsiliasi <strong>2.100+ data produk lama dari 14 dataset gudang</strong> terhadap <strong>40.000+ item master produk ERP</strong>.</li>
+              <li class="lens-item" data-tags="data erp">Mengelola migrasi dan pembersihan master data ERP (<strong>810+ vendor pricelist</strong>, <strong>300+ item aktif</strong>, dan penghapusan duplikasi kode/nama produk).</li>
+              <li class="lens-item" data-tags="erp pm">Mengonfigurasi hak akses berbasis peran (<em>role-based access</em>) dan <em>approval layers</em>, serta menangani <em>troubleshooting</em> isu operasional sistem.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Product: Ergonomics Lab Portal -->
+    <section class="section" id="portal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Featured Product — Portal Penilaian Lab Ergonomi 2026</h2>
+            <p class="section-subtitle">Aplikasi web untuk digitalisasi peer assessment 9 modul dan transparansi nilai praktikum</p>
+          </div>
+          <a class="btn btn-sm btn-secondary" href="https://6a33d3c41ded043c786bf74d--peerassesmentergonomi.netlify.app/" target="_blank" rel="noopener noreferrer">Buka aplikasi live</a>
+        </div>
+
+        <div class="portal-stack">
+          <span class="pill-emerald">Google Apps Script</span>
+          <span class="pill-cobalt">Google Sheets DB</span>
+          <span class="pill-neutral">HTML / CSS / JS</span>
+          <span class="pill-neutral">Netlify</span>
+        </div>
+
+        <div class="browser-workbench lens-item" data-tags="pm erp data">
+          <div class="browser-chrome">
+            <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="chrome-url mono">peerassesmentergonomi.netlify.app</div>
+            <div class="chrome-tabs" role="tablist" aria-label="Tampilan portal ergonomi">
+              <button type="button" class="wb-tab is-active" role="tab" aria-selected="true" data-ptab="setup">1. Setup Identitas</button>
+              <button type="button" class="wb-tab" role="tab" aria-selected="false" data-ptab="module">2. Form 9 Modul</button>
+              <button type="button" class="wb-tab" role="tab" aria-selected="false" data-ptab="arch">3. Arsitektur Data</button>
+              <button type="button" class="wb-tab" role="tab" aria-selected="false" data-ptab="live">4. Pratinjau Live</button>
+            </div>
+          </div>
+
+          <div class="wb-stage">
+            <div class="wb-panel is-active" data-ppanel="setup">
+              <div class="wb-split">
+                <div class="wb-media">
+                  <img src="assets/portal-setup.webp" alt="Tampilan Setup Identitas Kelompok dan Menu Akses pada Portal Penilaian Laboratorium Ergonomi 2026" width="760" height="475" loading="lazy">
+                </div>
+                <div class="wb-info">
+                  <h3>Setup Identitas &amp; Dual-Menu</h3>
+                  <p>Mahasiswa memilih kelompok (Kelompok 1–4) dan nama sendiri, lalu diarahkan ke dua menu utama: <strong>Isi Peer Assessment</strong> atau <strong>Lihat Nilai Saya</strong>. Dilengkapi panduan skala Likert 1–5 langsung di layar.</p>
+                  <ul class="mini-list">
+                    <li>Dropdown dinamis memuat anggota sesuai kelompok terpilih.</li>
+                    <li>Mencegah salah input identitas sebelum membuka formulir.</li>
+                    <li>Akses khusus <em>Portal Aslab</em> dengan autentikasi PIN 6 digit.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="wb-panel" data-ppanel="module" hidden>
+              <div class="wb-split">
+                <div class="wb-media">
+                  <img src="assets/portal-module.webp" alt="Antarmuka Penilaian 9 Modul dengan Progres Bar dan Skala Likert 1-5 pada Portal Ergonomi 2026" width="760" height="475" loading="lazy">
+                </div>
+                <div class="wb-info">
+                  <h3>Form Penilaian 9 Modul &amp; Validasi</h3>
+                  <p>Setiap mahasiswa menilai <em>Diri Sendiri</em> dan seluruh <em>Rekan Kelompok</em> pada skala 1–5 di sepanjang 9 modul praktikum dengan <strong>progress bar</strong> dan <strong>stepper modul</strong>.</p>
+                  <ul class="mini-list">
+                    <li>Validasi otomatis mencegah perpindahan modul jika ada anggota belum dinilai.</li>
+                    <li>Kolom catatan kontribusi opsional untuk umpan balik kualitatif.</li>
+                    <li>Dashboard nilai akhir menarik skor <em>Tes, Tugas, Laporan,</em> dan <em>Sidang</em> secara <em>real-time</em>.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="wb-panel" data-ppanel="arch" hidden>
+              <div class="arch-wrap">
+                <svg class="arch-svg" viewBox="0 0 820 220" role="img" aria-label="Diagram alur data Client UI Netlify ke Google Apps Script dan Google Sheets Database">
+                  <defs>
+                    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                      <path d="M0,0 L0,6 L9,3 z" fill="#059669"></path>
+                    </marker>
+                    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="1" refY="3" orient="auto">
+                      <path d="M9,0 L9,6 L0,3 z" fill="#1D4ED8"></path>
+                    </marker>
+                  </defs>
+                  <rect x="20" y="45" width="210" height="125" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"></rect>
+                  <rect x="20" y="45" width="210" height="32" rx="14" fill="#ECFDF5"></rect>
+                  <text x="125" y="66" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#047857">Client UI (Netlify)</text>
+                  <text x="125" y="102" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#334155">HTML / CSS / Vanilla JS</text>
+                  <text x="125" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#64748B">Setup Identitas &bull; Stepper 9 Modul</text>
+                  <text x="125" y="144" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#64748B">Dashboard Nilai &bull; PIN Modal</text>
+
+                  <line x1="238" y1="92" x2="296" y2="92" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowGreen)"></line>
+                  <text x="267" y="83" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#059669">POST / GET</text>
+                  <line x1="296" y1="126" x2="238" y2="126" stroke="#1D4ED8" stroke-width="2.2" marker-start="url(#arrowBlue)"></line>
+                  <text x="267" y="143" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1D4ED8">JSON</text>
+
+                  <rect x="305" y="45" width="210" height="125" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"></rect>
+                  <rect x="305" y="45" width="210" height="32" rx="14" fill="#EFF6FF"></rect>
+                  <text x="410" y="66" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#1D4ED8">Google Apps Script</text>
+                  <text x="410" y="102" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#334155">Serverless Web App API</text>
+                  <text x="410" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#64748B">Validasi Payload &amp; Routing</text>
+                  <text x="410" y="144" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#64748B">Verifikasi PIN Aslab</text>
+
+                  <line x1="523" y1="92" x2="581" y2="92" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowGreen)"></line>
+                  <text x="552" y="83" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#059669">append</text>
+                  <line x1="581" y1="126" x2="523" y2="126" stroke="#1D4ED8" stroke-width="2.2" marker-start="url(#arrowBlue)"></line>
+                  <text x="552" y="143" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1D4ED8">query</text>
+
+                  <rect x="590" y="45" width="210" height="125" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"></rect>
+                  <rect x="590" y="45" width="210" height="32" rx="14" fill="#F0FDFA"></rect>
+                  <text x="695" y="66" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#0F766E">Google Sheets DB</text>
+                  <text x="695" y="102" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#334155">Spreadsheet Database</text>
+                  <text x="695" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#64748B">Master Kelompok &amp; Mahasiswa</text>
+                  <text x="695" y="144" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#64748B">Rekap Skor &amp; Nilai Akhir</text>
+                </svg>
+                <p class="arch-note">Arsitektur tanpa biaya server berbayar: memudahkan asisten laboratorium mengelola master data dan nilai langsung dari Google Sheets sementara mahasiswa menikmati antarmuka web modern di Netlify.</p>
+              </div>
+            </div>
+
+            <div class="wb-panel" data-ppanel="live" hidden>
+              <div class="live-notice">
+                <p><strong>Mode baca saja:</strong> Pratinjau ini terhubung ke aplikasi produksi aktif. Hindari menekan tombol simpan/kirim agar tidak menambahkan data uji ke database Google Sheets laboratorium.</p>
+                <div class="live-actions">
+                  <button type="button" class="btn btn-sm btn-primary" id="loadIframeBtn">Muat pratinjau interaktif</button>
+                  <a class="btn btn-sm btn-secondary" href="https://6a33d3c41ded043c786bf74d--peerassesmentergonomi.netlify.app/" target="_blank" rel="noopener noreferrer">Buka di tab baru</a>
+                </div>
+              </div>
+              <div class="iframe-slot" id="iframeSlot">
+                <div class="iframe-placeholder">Klik <strong>Muat pratinjau interaktif</strong> untuk membuka aplikasi langsung di dalam bingkai ini (dimuat secara <em>on-demand</em> agar halaman portofolio tetap ringan).</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enterprise Deep-Dive + Interactive BPMN Stepper & Fuzzy Matching Demo -->
+    <section class="section section-alt" id="proyek">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Studi kasus proyek — Pharos Group</h2>
+            <p class="section-subtitle">Pilih inisiatif untuk melihat konteks, eksekusi, dampak, dan simulasi interaktif</p>
+          </div>
+        </div>
+
+        <div class="case-selector" role="tablist" aria-label="Pilih studi kasus proyek Pharos">
+          <button type="button" class="case-card-btn is-active lens-item" role="tab" aria-selected="true" data-case="erp" data-tags="erp pm">
+            <span class="case-tag">Inisiatif 01</span>
+            <strong>ERP Rollout &amp; Impact Study</strong>
+            <span class="case-metric mono">52% faster &bull; 44% shorter</span>
+          </button>
+          <button type="button" class="case-card-btn lens-item" role="tab" aria-selected="false" data-case="sys" data-tags="pm erp">
+            <span class="case-tag">Inisiatif 02</span>
+            <strong>New Development System Delivery</strong>
+            <span class="case-metric mono">BPMN &bull; Test Cases &bull; UAT</span>
+          </button>
+          <button type="button" class="case-card-btn lens-item" role="tab" aria-selected="false" data-case="fuzzy" data-tags="data erp">
+            <span class="case-tag">Inisiatif 03</span>
+            <strong>Python Fuzzy Matching Engine</strong>
+            <span class="case-metric mono">2.100+ &harr; 40.000+ master</span>
+          </button>
+        </div>
+
+        <div class="case-detail">
+          <!-- Case 1: ERP -->
+          <div class="case-panel is-active" data-cpanel="erp">
+            <div class="ced-grid">
+              <div>
+                <span class="ced-label">Konteks</span>
+                <p>Implementasi sistem ERP pada 2 anak perusahaan manufaktur di bawah Pharos Group yang melayani lebih dari 500 pengguna operasional lintas gudang dan pengadaan.</p>
+              </div>
+              <div>
+                <span class="ced-label">Eksekusi</span>
+                <p>Migrasi 300+ item aktif dan 810+ <em>vendor pricelist</em>, konfigurasi hak akses berbasis peran serta <em>approval layers</em>, penulisan buku panduan pengguna, dan wawancara <em>as-is vs. to-be</em>.</p>
+              </div>
+              <div>
+                <span class="ced-label is-emerald">Dampak</span>
+                <p><strong>Waktu proses turun 33,5 → 16 menit (52%)</strong>, <strong>lead time turun 9 → 5 hari (44%)</strong>, dan tingkat kepuasan pengguna aktif (CSAT) mencapai <strong>&gt;85%</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case 2: New Dev System + Interactive BPMN Pipeline Stepper -->
+          <div class="case-panel" data-cpanel="sys" hidden>
+            <div class="ced-grid">
+              <div>
+                <span class="ced-label">Konteks</span>
+                <p>Pengembangan sistem internal baru (<em>new development system</em>) untuk menggantikan alur proses manual sebelumnya.</p>
+              </div>
+              <div>
+                <span class="ced-label">Eksekusi</span>
+                <p>Mengumpulkan spesifikasi fungsional dan <em>multi-currency</em>, asesmen UI/UX, memetakan proses <em>to-be</em> dalam BPMN Visio, menyusun <em>test cases</em>, UAT, MoM, dan <em>issue ticketing</em>.</p>
+              </div>
+              <div>
+                <span class="ced-label is-emerald">Dampak</span>
+                <p>Menjaga keselarasan kebutuhan antara <em>business user</em> dan tim teknis serta meminimalkan cacat fitur sebelum rilis ke produksi.</p>
+              </div>
+            </div>
+
+            <div class="stepper-box">
+              <div class="stepper-title">Alur kerja interaktif — klik setiap tahap untuk melihat artefak:</div>
+              <div class="bpmn-steps" role="tablist" aria-label="Tahapan delivery sistem">
+                <button type="button" class="step-btn is-active" data-step="0"><span>1</span> Requirement &amp; Spec</button>
+                <button type="button" class="step-btn" data-step="1"><span>2</span> Visio BPMN Flow</button>
+                <button type="button" class="step-btn" data-step="2"><span>3</span> Test Cases &amp; UAT</button>
+                <button type="button" class="step-btn" data-step="3"><span>4</span> Ticketing &amp; MoM</button>
+              </div>
+              <div class="step-output" id="stepOutput" aria-live="polite">
+                <strong>1. Requirement &amp; Multi-Currency Spec</strong>
+                <p>Mengadakan diskusi bersama <em>user</em> bisnis dan tim teknis untuk mendokumentasikan kebutuhan fungsional, aturan mata uang ganda, serta asesmen usulan penyesuaian antarmuka (UI/UX).</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case 3: Fuzzy Matching + Interactive Demo -->
+          <div class="case-panel" data-cpanel="fuzzy" hidden>
+            <div class="ced-grid">
+              <div>
+                <span class="ced-label">Konteks</span>
+                <p>Inkonsistensi penamaan produk lama pada 14 dataset gudang menyulitkan pencocokan langsung ke 40.000+ item master produk ERP baru.</p>
+              </div>
+              <div>
+                <span class="ced-label">Eksekusi</span>
+                <p>Membangun skrip otomasi pencocokan teks berbasis <strong>Python (AI-assisted)</strong> menggunakan normalisasi string dan <em>fuzzy matching</em> untuk memberi kandidat kode produk terdekat.</p>
+              </div>
+              <div>
+                <span class="ced-label is-emerald">Dampak</span>
+                <p>Mempercepat rekonsiliasi <strong>2.100+ data produk lama</strong>, menekan risiko duplikasi kode master, dan memudahkan verifikasi akhir tim gudang.</p>
+              </div>
+            </div>
+
+            <div class="fuzzy-box">
+              <div class="fuzzy-head">
+                <div>
+                  <strong>Simulasi pencocokan nama produk gudang</strong>
+                  <span>Data contoh ilustratif — bukan data rahasia perusahaan</span>
+                </div>
+                <input type="search" id="fuzzyInput" placeholder="Ketik nama produk lama..." aria-label="Cari contoh nama produk lama">
+              </div>
+              <div class="fuzzy-samples">
+                <button type="button" class="sample-chip" data-sample="KRTN BOX UK 40X30 CM">KRTN BOX UK 40X30 CM</button>
+                <button type="button" class="sample-chip" data-sample="TINTA PRNTR BLK 100ML">TINTA PRNTR BLK 100ML</button>
+                <button type="button" class="sample-chip" data-sample="PLSTK WRP RLL 50CM">PLSTK WRP RLL 50CM</button>
+                <button type="button" class="sample-chip" data-sample="SRG TGN NITRIL M BX">SRG TGN NITRIL M BX</button>
+              </div>
+              <div class="fuzzy-results" id="fuzzyResults" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Akademik, Aslab & Organisasi -->
+    <section class="section" id="akademik">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Pengalaman laboratorium, akademik &amp; organisasi</h2>
+            <p class="section-subtitle">Tiga periode mengajar praktikum berturut-turut, penghargaan akademik, dan kepemimpinan kampus</p>
+          </div>
+        </div>
+
+        <!-- 3 Lab Cards -->
+        <div class="card-grid-3">
+          <article class="info-card lens-item" data-tags="data">
+            <div class="card-top-badge is-emerald">7 Modul &bull; 14 Mahasiswa</div>
+            <h3>Asisten Lab PPIC</h3>
+            <p class="card-meta">UKRIDA &bull; Agu – Des 2026</p>
+            <ul class="mini-list">
+              <li>Membimbing praktikum <em>MRP, Forecasting, Inventory, Aggregate Planning,</em> dan <em>BOM</em> memakai Excel.</li>
+              <li>Mengevaluasi laporan mingguan serta tugas praktikan.</li>
+              <li>Mensupervisi artikel riset mahasiswa menuju jurnal <strong>SINTA</strong>.</li>
+            </ul>
+          </article>
+
+          <article class="info-card lens-item" data-tags="pm erp data">
+            <div class="card-top-badge is-cobalt">9 Modul &bull; 14 Mahasiswa</div>
+            <h3>Asisten Lab Ergonomi</h3>
+            <p class="card-meta">UKRIDA &bull; Feb – Jul 2026</p>
+            <ul class="mini-list">
+              <li>Mendampingi eksperimen pengukuran kerja dan penilaian risiko ergonomi (<strong>RULA</strong> &amp; <strong>AutoCAD</strong>).</li>
+              <li>Meninjau laporan praktikum dengan umpan balik analitis terstruktur.</li>
+              <li>Membangun <strong>Web-Based Peer Assessment Portal</strong> (Apps Script, Sheets, Netlify).</li>
+            </ul>
+          </article>
+
+          <article class="info-card lens-item" data-tags="data">
+            <div class="card-top-badge is-teal">8 Modul &bull; 14 Mahasiswa</div>
+            <h3>Asisten Lab Statistika Industri</h3>
+            <p class="card-meta">UKRIDA &bull; Agu – Des 2025</p>
+            <ul class="mini-list">
+              <li>Membimbing pengolahan data statistik dengan <strong>SPSS</strong> dan Microsoft Excel.</li>
+              <li>Memvalidasi dataset proyek akhir serta mengawasi ujian praktikum.</li>
+              <li>Mendampingi penulisan artikel ilmiah untuk <strong>PKM</strong>.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Academic + Awards -->
+        <div class="split-2 mt-lg">
+          <div class="surface-card">
+            <h3 class="sub-heading">Pendidikan &amp; Penghargaan</h3>
+            <div class="edu-row">
+              <div>
+                <strong>S1 Teknik Industri — Universitas Kristen Krida Wacana (UKRIDA)</strong>
+                <p>2023 – Sekarang &bull; Semester 7</p>
+              </div>
+              <span class="gpa-pill mono">IPK 3.78/4.00</span>
+            </div>
+            <ul class="mini-list mt-sm">
+              <li><strong>UKRIDA Generasi Teknologi Scholarship Awardee (2023 – Sekarang):</strong> penerima beasiswa penuh atas konsistensi prestasi akademik.</li>
+              <li><strong>Top 10 Finalist PKM UKRIDA:</strong> terpilih dalam 10 besar proposal inovasi ilmiah tingkat universitas.</li>
+            </ul>
+          </div>
+
+          <div class="surface-card">
+            <h3 class="sub-heading">Timeline Organisasi</h3>
+            <ol class="org-timeline">
+              <li>
+                <strong>HMTI UKRIDA — Ketua Bidang PDD</strong>
+                <span>2025 – 2026 &bull; Memimpin publikasi, desain &amp; dokumentasi serta koordinasi lintas divisi dan mitra eksternal.</span>
+              </li>
+              <li>
+                <strong>BEM FTIK UKRIDA — Ketua Bidang PDD</strong>
+                <span>2024 – 2025 &bull; Memimpin tim media fakultas, membangun identitas visual resmi, dan merancang prosedur wawancara rekrutmen.</span>
+              </li>
+              <li>
+                <strong>Forum Akademis — Speaker &amp; Panitia</strong>
+                <span>Pembicara <em>LK Sharing Knowledge</em>, panitia <em>IIT Challenge</em>, dan tim media <em>LKMM</em>.</span>
+              </li>
+              <li>
+                <strong>BEM Muda — Anggota Aktif</strong>
+                <span>Pengenalan kepemimpinan dasar dan keterlibatan program kemahasiswaan fakultas.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Academic & Social Projects with Lightbox -->
+        <div class="section-subhead mt-xl">
+          <h3>Proyek akademik &amp; sosial</h3>
+          <span>Klik kartu untuk melihat detail dan memperbesar foto</span>
+        </div>
+
+        <div class="card-grid-3">
+          <button type="button" class="photo-card lens-item" data-tags="pm data" data-modal-img="assets/proj-iot.webp" data-modal-title="SmartTech Expo 2026 — IoT Smart Parking System" data-modal-desc="Merancang sistem pemantauan slot parkir real-time berbasis mikrokontroler ESP32, basis data SQL pencatat kendaraan keluar-masuk, serta portal web mobile untuk pemantauan jarak jauh dan kendali gerbang darurat. Dipresentasikan di SmartTech Expo 2026.">
+            <img src="assets/proj-iot.webp" alt="Prototipe IoT Smart Parking System pada SmartTech Expo 2026" width="340" height="170" loading="lazy">
+            <div class="photo-card-body">
+              <strong>SmartTech Expo 2026</strong>
+              <span>IoT Smart Parking System</span>
+              <p>Monitoring slot real-time dengan ESP32, database SQL, dan portal kendali gerbang mobile.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card lens-item" data-tags="pm" data-modal-img="assets/proj-jovin.webp" data-modal-title="Jovin Smart School — Pemberdayaan Pendidikan" data-modal-desc="Program pemberdayaan sosial masyarakat melalui perancangan kurikulum belajar praktis serta pendampingan pelaksanaan belajar harian anak-anak di komunitas lokal.">
+            <img src="assets/proj-jovin.webp" alt="Kegiatan belajar bersama di program Jovin Smart School" width="340" height="170" loading="lazy">
+            <div class="photo-card-body">
+              <strong>Jovin Smart School</strong>
+              <span>Social Empowerment Program</span>
+              <p>Perancangan kurikulum praktis dan pendampingan belajar harian anak-anak komunitas lokal.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card lens-item" data-tags="data" data-modal-img="assets/proj-ergo.webp" data-modal-title="Community Ergonomics — Kolaborasi Optometri &amp; TI" data-modal-desc="Menginisiasi program pemeriksaan kesehatan mata gratis hasil kolaborasi Teknik Industri dan Optometri UKRIDA, disertai penyuluhan ergonomi stasiun kerja bagi masyarakat sekitar.">
+            <img src="assets/proj-ergo.webp" alt="Kegiatan Community Ergonomics kolaborasi Teknik Industri dan Optometri UKRIDA" width="340" height="170" loading="lazy">
+            <div class="photo-card-body">
+              <strong>Community Ergonomics</strong>
+              <span>Public Health &amp; Workstation Education</span>
+              <p>Pemeriksaan mata gratis dan edukasi ergonomi stasiun kerja di lingkungan warga lokal.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keahlian & Sertifikasi -->
+    <section class="section section-alt" id="keahlian">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Matriks keahlian &amp; sertifikasi</h2>
+            <p class="section-subtitle">Alat teknis, metodologi produk/proses, bahasa, serta kredensial terverifikasi</p>
+          </div>
+          <div class="skill-filter" role="tablist" aria-label="Filter kategori keahlian">
+            <button type="button" class="sf-btn is-active" data-sfilter="all">Semua</button>
+            <button type="button" class="sf-btn" data-sfilter="tech">Technical</button>
+            <button type="button" class="sf-btn" data-sfilter="product">Product &amp; Process</button>
+            <button type="button" class="sf-btn" data-sfilter="soft">Soft Skills</button>
+          </div>
+        </div>
+
+        <div class="skill-cloud" id="skillCloud">
+          <span class="sk" data-scat="tech" data-tags="data erp">Microsoft Excel (Expert)</span>
+          <span class="sk" data-scat="tech" data-tags="data">Google Sheets</span>
+          <span class="sk" data-scat="tech" data-tags="erp pm">MS Visio (BPMN)</span>
+          <span class="sk" data-scat="tech" data-tags="data pm">SQL</span>
+          <span class="sk" data-scat="tech" data-tags="data erp">Python</span>
+          <span class="sk" data-scat="tech" data-tags="pm data">Google Apps Script</span>
+          <span class="sk" data-scat="tech" data-tags="erp">ERP Systems</span>
+          <span class="sk" data-scat="tech" data-tags="data">SPSS</span>
+          <span class="sk" data-scat="tech" data-tags="data">AutoCAD &amp; RULA</span>
+          <span class="sk" data-scat="tech" data-tags="pm">Netlify</span>
+          <span class="sk" data-scat="tech" data-tags="data pm">Arduino &amp; ESP32</span>
+          <span class="sk" data-scat="tech" data-tags="pm data">Claude Code &amp; Antigravity</span>
+
+          <span class="sk is-product" data-scat="product" data-tags="pm erp">Requirement Gathering</span>
+          <span class="sk is-product" data-scat="product" data-tags="pm">PRD / Functional Docs</span>
+          <span class="sk is-product" data-scat="product" data-tags="erp pm">BPMN Process Design</span>
+          <span class="sk is-product" data-scat="product" data-tags="pm erp">UAT &amp; Test Case Design</span>
+          <span class="sk is-product" data-scat="product" data-tags="pm erp">Issue Ticketing &amp; MoM</span>
+          <span class="sk is-product" data-scat="product" data-tags="erp data">Master Data Governance</span>
+          <span class="sk is-product" data-scat="product" data-tags="data">PPIC (MRP &amp; Forecasting)</span>
+          <span class="sk is-product" data-scat="product" data-tags="pm">User Interviews</span>
+
+          <span class="sk is-soft" data-scat="soft" data-tags="pm erp data">Cross-Functional Communication</span>
+          <span class="sk is-soft" data-scat="soft" data-tags="pm erp">Stakeholder Coordination</span>
+          <span class="sk is-soft" data-scat="soft" data-tags="pm erp data">Leadership</span>
+          <span class="sk is-soft" data-scat="soft" data-tags="data erp">Analytical Thinking</span>
+          <span class="sk is-soft" data-scat="soft" data-tags="pm erp data">Problem Solving</span>
+          <span class="sk is-soft" data-scat="soft" data-tags="data erp">Attention to Detail</span>
+          <span class="sk is-soft" data-scat="soft" data-tags="pm erp">Bahasa Indonesia (Native)</span>
+          <span class="sk is-soft" data-scat="soft" data-tags="pm erp data">English (Intermediate Working)</span>
+        </div>
+
+        <h3 class="sub-heading mt-xl">Sertifikasi (LinkedIn)</h3>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <span class="cert-badge is-emerald">XL</span>
+            <div>
+              <strong>Microsoft Excel Intensive Bootcamp (Expert)</strong>
+              <p>KarirNex &bull; Jun 2026 — Pengolahan Data Kompleks &amp; Advanced Analytics</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <span class="cert-badge is-cobalt">AI</span>
+            <div>
+              <strong>Unleash the Power of AI Agents</strong>
+              <p>IBM &bull; Jun 2026 — Arsitektur Agen AI &amp; Otomasi Alur Kerja</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <span class="cert-badge is-indigo">ML</span>
+            <div>
+              <strong>Classifying Data Using IBM Granite</strong>
+              <p>IBM &bull; Jun 2026 — Klasifikasi Data &amp; Machine Learning</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <span class="cert-badge is-teal">DA</span>
+            <div>
+              <strong>Getting Started with Data</strong>
+              <p>IBM &bull; May 2026 — Literasi Data, Validasi &amp; Analitik Dasar</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <span class="cert-badge is-amber">ES</span>
+            <div>
+              <strong>21st Century Core Employability Skills</strong>
+              <p>Wadhwani Foundation &bull; Dec 2023 — Komunikasi &amp; Problem Solving</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <span class="cert-badge is-cobalt">3D</span>
+            <div>
+              <strong>Associate — Additive Manufacturing</strong>
+              <p>Dassault Syst&egrave;mes &bull; Dec 2023 — 3D CAD SolidWorks &amp; Manufaktur Aditif</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="contact-banner">
+          <div>
+            <h2 class="section-title">Siap berkontribusi untuk tim produk &amp; proses Anda</h2>
+            <p class="body-text">Tersedia untuk kesempatan magang mulai Februari 2027 di posisi Product Management, Product Development, Business Process, atau Business/Data Analyst.</p>
+          </div>
+          <div class="contact-cards">
+            <div class="c-card">
+              <span>Email</span>
+              <a href="mailto:erikasoyaj@gmail.com">erikasoyaj@gmail.com</a>
+              <button type="button" class="link-btn" id="copyEmailFooter">Salin</button>
+            </div>
+            <div class="c-card">
+              <span>LinkedIn</span>
+              <a href="https://www.linkedin.com/in/erikasoya11" target="_blank" rel="noopener noreferrer">linkedin.com/in/erikasoya11</a>
+            </div>
+            <div class="c-card">
+              <span>Portal Live</span>
+              <a href="https://6a33d3c41ded043c786bf74d--peerassesmentergonomi.netlify.app/" target="_blank" rel="noopener noreferrer">peerassesmentergonomi.netlify.app</a>
+            </div>
+            <div class="c-card">
+              <span>Telepon / WhatsApp</span>
+              <a href="tel:+6282147202302">+62 821-4720-2302</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Maria Erika Julieta Soya &bull; Teknik Industri, UKRIDA</span>
+      <span>Jakarta, Indonesia &bull; Diperbarui Desember 2026</span>
+    </div>
+  </footer>
+
+  <!-- Project Lightbox Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup modal">&times;</button>
+      <img id="modalImg" src="" alt="">
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
